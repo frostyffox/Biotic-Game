@@ -1,0 +1,10 @@
+1. detect Euglena in a video feed (microscope camera or recorded video)
+2. track their position and movement direction (2D)
+3. plot their trajectories in live
+4. store data to check if they are moving towards a light source
+
+Tools
+- OpenCV > image processing and tracking
+- Matplotlib > visualisation
+
+Sources: MP4, AVI, webcam
