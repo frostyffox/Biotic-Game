@@ -8,3 +8,11 @@ Tools
 - Matplotlib > visualisation
 
 Sources: MP4, AVI, webcam
+
+Issues
+- prioritise organisms who move and are well in focus
+> use Laplacian variance (focus measure)
+low values (== blurry) will be ignored
+
+- to prioritise moving organisms we can compare a few consequent frames 
+and exclude low displacement
